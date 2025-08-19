@@ -1,0 +1,176 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    
+}
+html{
+    --maincolor:#009387;
+    --mainbackgroundColor:#5ccec45c;
+    --buttonColor:#FF6D2C;
+}
+.header{
+    display:flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    height: 50px;
+}
+.header-content{
+    display: flex;
+    gap:100px;
+    margin-top: 7px;
+}
+.logo{
+   font-size: 24px; 
+   color:var( --buttonColor);
+}
+.header button{
+    width:65px;
+    height: 40px;
+    font-weight: bold;
+    font-size: 15px;
+    color:#fff;
+    background-color: var( --buttonColor);
+    border-radius: 10px;
+    transition: all .5s;
+}
+.header button:hover{
+    background-color: var( --buttonColor);
+    box-shadow: 3px 2px rgba(0, 0, 0, 0.236);
+}
+.home{
+ background-color:var( --mainbackgroundColor);
+}
+.section2{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.headline-2{
+    font-size: 50px;
+    font-weight: 900;
+    height:40px;
+    width:600px;
+    word-spacing: 2px;
+    margin-top: 40px;
+    margin-bottom: 110px;
+    text-align: center;
+}
+
+.headline-2 span{
+    color:var(  --maincolor);
+    font-family: "Covered By Your Grace", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+.section3{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: var(--mainbackgroundColor);
+    margin-top: 30px;
+    min-height: 600px;
+}
+.section3 img{
+    width:1024px;
+   height: 226px;
+}
+.headline-3{
+    font-size: 50px;
+    font-weight: 900;
+    height:40px;
+    width:500px;
+    word-spacing: 2px;
+    margin-top: 50px;
+    margin-bottom: 110px;
+    text-align: center;
+    margin-bottom: 150px;
+}
+.headline-3 span{
+    color:var(  --maincolor);
+    font-family: "Covered By Your Grace", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.headline-4{
+    font-size: 50px;
+    font-weight: 900;
+    height:40px;
+    width:700px;
+    word-spacing: 2px;
+    margin-top: 50px;
+    margin-bottom: px;
+    text-align: center;
+    margin-bottom: 100px;
+}
+.headline-4 span{
+    color:var(  --maincolor);
+    font-family: "Covered By Your Grace", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+.continer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:center;
+    align-items: center;
+}
+.cards{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    height: 500px;
+    width:1000px;
+}
+.card{
+    margin-top: 60px;
+    width:30%;
+    height: 400.53px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 2px 3px rgba(0, 0, 0, 0.236);
+}
+.card-content{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap:10px;
+}
+.card h3{
+    margin-top: 30px;
+    color:#2E2F35; 
+    font-weight: bold;
+    font-size: 25px;
+    width:260px;
+}
+.card h5{
+    color:#58595D; 
+    width:250px;
+}
+.card img{
+   width: 70%;
+   object-fit: contain;
+   margin-top: 50px;
+}
+.footer{
+    display: flex;
+    margin-top: 500px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--mainbackgroundColor);
+    height: 300px;
+}
+.item{
+    margin: 80px;
+}
+.footer h6{
+    width:200px;
+}
+.item h3{
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.item p{
+    margin-bottom: 10px;
+}
